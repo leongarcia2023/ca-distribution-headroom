@@ -1,0 +1,4 @@
+# Tested with Python 3.13, matplotlib 3.11.2, numpy 2.5.3 and requests 2.34.2.
+matplotlib
+numpy
+requests

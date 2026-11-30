@@ -1,0 +1,2 @@
+# Keep the snapshot CSVs byte for byte so their SHA-256 hashes hold.
+data/snapshot_2026-09-09/*.csv -text

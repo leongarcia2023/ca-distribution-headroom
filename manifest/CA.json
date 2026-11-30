@@ -1,0 +1,26 @@
+{
+  "state": "CA",
+  "utility_ids": {"PG&E": 14328, "SCE": 17609},
+  "unit": "MW",
+  "start_year": 2026,
+  "end_year": 2030,
+  "site_sizes_mw": [5, 20],
+  "screen_margin": 1.25,
+  "quantity": "published_planning_margin",
+  "firm_capacity_established": false,
+  "sources": {
+    "pge_loading": "https://services2.arcgis.com/mJaJSax0KPHoCNB6/arcgis/rest/services/DRPComplianceRelProd/FeatureServer/31",
+    "pge_needs": "https://services2.arcgis.com/mJaJSax0KPHoCNB6/arcgis/rest/services/DRPComplianceRelProd/FeatureServer/28",
+    "sce_planning": "https://drpep.sce.com/arcgis_server/rest/services/Hosted/GNA_Layer/FeatureServer/5",
+    "sce_locations": "https://drpep.sce.com/arcgis_server/rest/services/Hosted/GNA_Layer/FeatureServer/1",
+    "sce_publication": "https://drpep.sce.com/arcgis_server/rest/services/Hosted/GNA_Layer/FeatureServer/4"
+  },
+  "documentation": {
+    "pge": "https://www.pge.com/assets/pge/docs/about/doing-business-with-pge/pge-grip-user-guide.pdf",
+    "pge_definition": "User guide pp.11,13: normal operating rating in MW; demand forecasts at bank level. Not an N-1 rating.",
+    "sce": "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M541/K492/541492933.PDF",
+    "sce_definition": "SCE 2024 GNA Appendix A p.42 describes projected demand versus planned loading limit. This adapter reads the 2026 publication and checks its published remaining capacity against its own components wherever disclosed.",
+    "pge_missing_policy": "Observed repeated -99.99 values are withheld from arithmetic. Their exact publisher encoding remains unconfirmed; ordinary negative loads are preserved but held for review.",
+    "sce_missing_policy": "Observed -9999 components are withheld from arithmetic; independently published subst_capacity is retained and flagged as components withheld."
+  }
+}
